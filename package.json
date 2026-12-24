@@ -1,0 +1,14 @@
+{
+  "name": "dispatch-desk-voice-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time Hinglish voice AI dispatch desk on Twilio Media Streams + Gemini Live",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
